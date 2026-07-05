@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+build/
+all_code.txt
+bundle_code.js
