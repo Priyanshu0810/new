@@ -52,7 +52,7 @@ README.md
 ## Installation
 Clone the repository:
 ```bash
-git clone https://github.com/your-username/school-management-system.git
+git clone https://github.com/Priyanshu0810/school-management-system.git
 ```
 Go to the project folder:
 ```bash
